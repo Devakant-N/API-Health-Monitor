@@ -1,0 +1,4 @@
+API,Status,HTTP Code,Response Time (sec),JSON
+GitHub API,UP,200,0.553,Valid JSON
+Cat Fact API,UP,200,1.167,Valid JSON
+Weather API,UP,200,2.461,Valid JSON
